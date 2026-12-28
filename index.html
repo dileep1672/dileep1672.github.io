@@ -4,19 +4,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dileep Mittapally · Developer tools</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:0 5vw 70px;background:#090f20;color:#eff5ff;font:17px/1.6 system-ui}nav,footer{display:flex;align-items:center;gap:22px;padding:25px 0;border-bottom:1px solid #27334c}nav strong{color:#70e5ce;margin-right:auto;font: bold 25px monospace}a{color:#77e7d1;text-underline-offset:5px}a:hover{color:white}h1,h2{letter-spacing:-.05em;line-height:1.08;margin:12px 0}h1{font-size:clamp(40px,7vw,78px)}h2{font-size:32px}header{padding:65px 0 42px}p{color:#bdcbe1;max-width:610px}small{font:13px monospace;letter-spacing:1.6px;color:#77e7d1}article{border:1px solid #30415f;background:#111d36;border-radius:20px;padding:clamp(20px,4vw,40px)}section,main{display:grid;grid-template-columns:1fr 1fr;gap:18px}main{align-items:center}section{margin:18px 0}pre{background:#070d1a;border-radius:12px;padding:20px;font:14px/1.9 monospace;white-space:pre-wrap;color:#89efd7}del{color:#ffb5aa;text-decoration:none}a+a{margin-left:12px}nav a{margin:0!important}@media(max-width:740px){section,main{grid-template-columns:1fr}nav{font-size:15px}}
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:0 5vw 70px;background:#090f20;color:#eff5ff;font:17px/1.6 system-ui}nav,footer{display:flex;align-items:center;gap:22px;padding:25px 0;border-bottom:1px solid #27334c}nav strong{color:#70e5ce;margin-right:auto;font: bold 25px monospace}a{color:#77e7d1;text-underline-offset:5px}a:hover{color:white}h1,h2{letter-spacing:-.05em;line-height:1.08;margin:12px 0}h1{font-size:clamp(40px,7vw,78px)}h2{font-size:32px}header{padding:65px 0 42px}p{color:#bdcbe1;max-width:610px}small{font:13px monospace;letter-spacing:1.6px;color:#77e7d1}article{border:1px solid #30415f;background:#111d36;border-radius:20px;padding:clamp(20px,4vw,40px)}section,.feature{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature{align-items:center}section{margin:18px 0}pre{background:#070d1a;border-radius:12px;padding:20px;font:14px/1.9 monospace;white-space:pre-wrap;color:#89efd7}del{color:#ffb5aa;text-decoration:none}a+a{margin-left:12px}nav a{margin:0!important}@media(max-width:740px){section,.feature{grid-template-columns:1fr}nav{font-size:15px}}
 </style>
 <nav><strong>&lt;D&gt;</strong><a href="https://github.com/dileep1672">GitHub ↗</a><a href="https://www.linkedin.com/in/dileep-mittapally-90441b160/">LinkedIn ↗</a></nav>
 <header><small>DEVELOPER TOOLS / LOCAL AI</small><h1>Dileep Mittapally</h1><p>I build tools that make code changes easier to review. My current focus is using local AI to resolve Git conflicts while keeping developers in control.</p></header>
-<article><main><div><small>01 / PYTHON + OLLAMA</small><h2>Merge Lens</h2><p>One branch raises a timeout. Another adds retries. Preview a combined edit, approve each file and undo changes by recovery ID.</p><a href="https://github.com/dileep1672/merge-lens-ai">View CLI</a><a href="https://github.com/dileep1672/merge-lens-ai/blob/main/BENCHMARK.md">Benchmarks</a></div>
+<article><div class="feature"><div><small>01 / PYTHON + OLLAMA</small><h2>Merge Lens</h2><p>One branch raises a timeout. Another adds retries. Preview a combined edit, approve each file and undo changes by recovery ID.</p><a href="https://github.com/dileep1672/merge-lens-ai">View CLI</a><a href="https://github.com/dileep1672/merge-lens-ai/blob/main/BENCHMARK.md">Benchmarks</a></div>
 <pre><span style="color:#a7bad8">$ merge-lens client.py
   --model qwen2.5-coder:1.5b
 
-# Example diff</span>
+# Simplified example</span>
 <del>- get(url, timeout=10)
 - get(url, timeout=5, retries=3)</del>
-+ get(url, timeout=10, retries=3)</pre></main></article>
++ get(url, timeout=10, retries=3)</pre></div></article>
 <section>
-<article><small>02 / ACCESSIBILITY</small><h2>Contrast Lab</h2><p>Try a pair of colors and check WCAG AA results for two text sizes.</p><a href="contrast-lab/">Try demo</a><a href="https://github.com/dileep1672/contrast-lab">Code</a></article>
-<article><small>03 / JAVASCRIPT</small><h2>Split Right</h2><p>Share a bill and tip evenly, including those last few cents.</p><a href="split-right/">Try demo</a><a href="https://github.com/dileep1672/split-right">Code</a></article>
+<article><small>02 / FASTAPI + REACT</small><h2>Log Pulse</h2><p>Watch error rates across 100 events and group repeated failures in a WebSocket dashboard.</p><a href="https://github.com/dileep1672/log-pulse">View project</a><a href="https://github.com/dileep1672/log-pulse/blob/main/dashboard.png">Preview</a></article>
+<article><small>03 / PYTHON + GITHUB API</small><h2>Review Patch</h2><p>Inspect added lines in a pull request and compare local AI findings with a check for division by zero.</p><a href="https://github.com/dileep1672/review-patch">View project</a></article>
+<article><small>04 / ACCESSIBILITY</small><h2>Contrast Lab</h2><p>Try a pair of colors and check WCAG AA results for two text sizes.</p><a href="contrast-lab/">Try demo</a><a href="https://github.com/dileep1672/contrast-lab">Code</a></article>
+<article><small>05 / JAVASCRIPT</small><h2>Split Right</h2><p>Share a bill and tip evenly, including those last few cents.</p><a href="split-right/">Try demo</a><a href="https://github.com/dileep1672/split-right">Code</a></article>
 </section></html>
